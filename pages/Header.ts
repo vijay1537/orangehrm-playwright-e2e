@@ -1,4 +1,4 @@
-import {Page, Locator, Expect} from '@playwright/test';
+import {Page, Locator} from '@playwright/test';
 
 export class Header{
     readonly page;
